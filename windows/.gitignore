@@ -1,0 +1,9 @@
+# Locally built executable and third-party ADB binaries
+/bin/
+
+# User-supplied wallpaper (the repository ships only test-card.png)
+/assets/wallpaper.png
+/assets/wallpaper.jpg
+
+# Local runtime / caches
+/runtime/

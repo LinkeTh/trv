@@ -1,0 +1,47 @@
+# Generic wallpaper + clock + GPU theme for TR-VISION HOME / trv.
+# Supply your own 480x484 PNG at assets/wallpaper.png (not committed).
+# For readability, the verified wallpaper adds dark navy gradients at the
+# top and bottom; any equivalent high-contrast background works.
+# The file name stays test-card.toml for launcher compatibility.
+
+[meta]
+name = "Wallpaper + Clock + GPU"
+description = "Custom wallpaper with a warm-gold live clock at top and mint-green live GPU temperature at bottom"
+
+[[widget]]
+type = "image"
+path = "assets/wallpaper.png"
+x = 0
+y = 0
+width = 480
+height = 484
+alpha = 1.0
+
+# view_type 0x03: firmware-rendered digital clock.
+[[widget]]
+type = "clock"
+time_format = "hh:mm:ss"
+x = 122
+y = 16
+width = 250
+height = 60
+text_size = 48
+color = "#FFD54A"
+alpha = 1.0
+bold = true
+
+# view_type 0x02: live NVIDIA GPU temperature, refreshed periodically by cmd15 (7s default).
+[[widget]]
+type = "metric"
+source = "gpu_temp"
+unit = "°C"
+label = "GPU "
+show_label = true
+x = 154
+y = 425
+width = 230
+height = 48
+text_size = 38
+color = "#5CFFB0"
+alpha = 1.0
+bold = true
